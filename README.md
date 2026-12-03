@@ -53,7 +53,7 @@ The game is designed for a fixed side-on camera and the included 2.5D route. It 
 | `src/ui/`, `src/styles/main.css` | HTML/CSS title, phase HUD, pause, settings and results screens |
 | `src/i18n/*.json` | English and Simplified Chinese UI copy |
 
-## Credits and licenses
+## Licenses
 
 The starter's font assets remain intact: ManusCC0 and ManusCC0 Sans CJK SC are CC0 1.0; see `public/fonts/ManusCC0-LICENSE.txt`. Runtime libraries include three.js (MIT) and Rapier (Apache-2.0). The generated game character and art are registered in the project's managed asset workflow.
 
